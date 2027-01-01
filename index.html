@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spreadsheet and Office Automation</title>
+<meta name="description" content="Excel, VBA and Python automation projects for spreadsheet reporting, email, data pipelines and documents.">
+<style>
+  :root { --navy: #1f3864; --ink: #1f2933; --muted: #52606d; --line: #e4e7eb; --bg: #f5f7fa; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.5; }
+  header { background: var(--navy); color: #fff; padding: 48px 24px; }
+  header .wrap, main { max-width: 1100px; margin: 0 auto; }
+  header h1 { margin: 0 0 8px; font-size: 2.1rem; }
+  header p { margin: 0; max-width: 720px; color: #d9e2ec; font-size: 1.05rem; }
+  main { padding: 16px 24px 48px; }
+  h2 { color: var(--navy); margin: 40px 0 16px; font-size: 1.4rem; border-bottom: 2px solid var(--line); padding-bottom: 6px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; height: 210px; object-fit: cover; object-position: top left; border-bottom: 1px solid var(--line); background: #fff; }
+  .card .body { padding: 16px 18px 18px; }
+  .card h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .card h3 a { color: var(--navy); text-decoration: none; }
+  .card h3 a:hover { text-decoration: underline; }
+  .card p { margin: 0; color: var(--muted); }
+  footer { text-align: center; color: var(--muted); padding: 24px; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Spreadsheet and Office Automation</h1>
+    <p>Excel, VBA and Python projects that replace repetitive spreadsheet, email, Outlook and PDF work with repeatable scripts. Each repository includes sample data, tests and setup instructions.</p>
+  </div>
+</header>
+<main>
+  <h2>Excel reporting</h2>
+  <div class="grid">
+    <article class="card">
+      <a href="https://github.com/HaydenKSmith/vba-to-python-sales-report"><img src="images/vba-to-python-sales-report.png" alt="Raw sales export next to the monthly sales report produced from it"></a>
+      <div class="body">
+        <h3><a href="https://github.com/HaydenKSmith/vba-to-python-sales-report">VBA to Python sales report</a></h3>
+        <p>Replaces a legacy Excel VBA monthly sales report macro with a tested Python script using pandas and openpyxl.</p>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://github.com/HaydenKSmith/excel-report-automation"><img src="images/excel-report-automation.png" alt="Three site timesheets consolidated into one master workbook"></a>
+      <div class="body">
+        <h3><a href="https://github.com/HaydenKSmith/excel-report-automation">Excel report automation</a></h3>
+        <p>Consolidates weekly site timesheets from several Excel workbooks into one validated, formatted master workbook.</p>
+      </div>
+    </article>
+  </div>
+
+  <h2>Dashboards</h2>
+  <div class="grid">
+    <article class="card">
+      <a href="https://github.com/HaydenKSmith/excel-to-powerbi"><img src="images/excel-to-powerbi.png" alt="Overview page of the Power BI dashboard"></a>
+      <div class="body">
+        <h3><a href="https://github.com/HaydenKSmith/excel-to-powerbi">Excel to Power BI</a></h3>
+        <p>Cleans a messy Excel operations workbook with Power Query and builds a star-schema model and Power BI dashboard.</p>
+      </div>
+    </article>
+  </div>
+
+  <h2>Email and Outlook</h2>
+  <div class="grid">
+    <article class="card">
+      <a href="https://github.com/HaydenKSmith/weekly-email-report"><img src="images/weekly-email-report.png" alt="Weekly operations email report with charts"></a>
+      <div class="body">
+        <h3><a href="https://github.com/HaydenKSmith/weekly-email-report">Weekly email report</a></h3>
+        <p>Builds a weekly operations summary with charts from a spreadsheet and emails it automatically on a schedule.</p>
+      </div>
+    </article>
+    <article class="card">
+      <a href="https://github.com/HaydenKSmith/outlook-calendar-to-excel"><img src="images/outlook-calendar-to-excel.png" alt="Outlook calendar export turned into an Excel schedule"></a>
+      <div class="body">
+        <h3><a href="https://github.com/HaydenKSmith/outlook-calendar-to-excel">Outlook calendar to Excel</a></h3>
+        <p>Refreshes an Excel planning workbook from a shared Outlook calendar through Microsoft Graph, with a CSV or ICS export fallback.</p>
+      </div>
+    </article>
+  </div>
+
+  <h2>Data pipelines</h2>
+  <div class="grid">
+    <article class="card">
+      <a href="https://github.com/HaydenKSmith/excel-to-sql-pipeline"><img src="images/excel-to-sql-pipeline.png" alt="Messy equipment workbook loaded into database tables"></a>
+      <div class="body">
+        <h3><a href="https://github.com/HaydenKSmith/excel-to-sql-pipeline">Excel to SQL pipeline</a></h3>
+        <p>Loads messy Excel workbooks into a validated SQLite or PostgreSQL database with a repeatable pipeline.</p>
+      </div>
+    </article>
+  </div>
+
+  <h2>Documents and PDFs</h2>
+  <div class="grid">
+    <article class="card">
+      <a href="https://github.com/HaydenKSmith/pdf-table-extractor"><img src="images/pdf-table-extractor.png" alt="Invoice PDFs and the extracted line-item spreadsheet"></a>
+      <div class="body">
+        <h3><a href="https://github.com/HaydenKSmith/pdf-table-extractor">PDF table extractor</a></h3>
+        <p>Extracts line-item tables from digital and scanned PDF invoices into a validated Excel workbook.</p>
+      </div>
+    </article>
+  </div>
+</main>
+<footer>Hayden Smith</footer>
+</body>
+</html>
